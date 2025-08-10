@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "994797842172",
+    "project_id": "authentication-c33de",
+    "storage_bucket": "authentication-c33de.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:994797842172:android:20a43a6cbf46b9e08b7179",
+        "android_client_info": {
+          "package_name": "com.example.sihproject"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyACy1m9njcveIN8tFGOEMZasJ814iXuUz0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
